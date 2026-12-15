@@ -1,0 +1,6 @@
+{
+  "name": "Chach — Assistant d'Alexandre Herranz",
+  "description": "Assistant virtuel texte et vocal dédié aux recruteurs pour explorer le parcours, les compétences commerciales B2B/B2C et les expériences d'Alexandre Herranz.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
